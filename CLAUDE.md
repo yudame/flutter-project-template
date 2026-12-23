@@ -78,6 +78,9 @@ dart format .
 
 ## Key Patterns
 
+### New Features
+Use `lib/features/home/` as the example to copy. Models go in `lib/features/{feature}/data/models/` (cross-feature ones in `lib/shared/models/`), carry `id`, `createdAt` and `updatedAt` by default, and get test factories in `test/factories/`.
+
 ### Connectivity-Aware Repository
 Repositories should handle three states: online (full API), poor (short timeouts + cache fallback), offline (cache only).
 
