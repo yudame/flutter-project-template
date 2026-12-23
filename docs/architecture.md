@@ -597,28 +597,7 @@ flutter pub run build_runner clean
 
 ## Common Conventions
 
-### Naming
-- **Files:** `snake_case.dart`
-- **Classes:** `PascalCase`
-- **Variables/Functions:** `camelCase`
-- **Constants:** `kConstantName` (k prefix)
-- **Private:** `_leadingUnderscore`
-
-### File Organization
-
-**BLoC Files:**
-```
-feature/presentation/bloc/
-├── feature_bloc.dart      # Main BLoC + part declarations
-├── feature_event.dart     # Freezed events (part of bloc)
-└── feature_state.dart     # Freezed states (part of bloc)
-```
-
-**Model Files:**
-```
-feature/data/models/
-└── feature_model.dart     # Freezed model + json_serializable
-```
+See [standards.md](standards.md).
 
 ---
 

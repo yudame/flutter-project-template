@@ -171,6 +171,7 @@ Copy the patterns in `lib/features/home/`: model, repository, BLoC and page, wit
 
 ## Documentation
 
+- **[Standards](docs/standards.md)** - Model fields, file locations and naming
 - **[Architecture Guide](docs/architecture.md)** - Complete architecture patterns
 - **[Setup Reference](docs/setup_reference.md)** - Setup and implementation details
 - **[Testing Guide](docs/testing.md)** - Testing patterns and conventions
