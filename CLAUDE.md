@@ -8,6 +8,7 @@ This is a **source-bearing Flutter architecture template** for small teams (2-5 
 
 ## Key Files
 
+- `docs/standards.md` - Model fields, file locations and naming
 - `docs/architecture.md` - Reference guidelines + **planned features** (Database Layer)
 - `docs/implemented.md` - Documentation for already-built features (connectivity, network, offline queue, BLoC patterns)
 - `docs/setup_reference.md` - Environment setup and critical implementation patterns
@@ -77,6 +78,9 @@ dart format .
 ```
 
 ## Key Patterns
+
+### New Features
+Use `lib/features/home/` as the example to copy, and follow `docs/standards.md`.
 
 ### Connectivity-Aware Repository
 Repositories should handle three states: online (full API), poor (short timeouts + cache fallback), offline (cache only).
